@@ -6,3 +6,4 @@ Documentation edits needed since last update (mid-December 2019)
 - Private call handling
 - Lastheard screen SK1
 - Manual backlight
+- Talker Alias transmission/handling
