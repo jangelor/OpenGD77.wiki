@@ -1,6 +1,4 @@
-Welcome to the OpenGD77 wiki!
-
-Documentation edits needed since last update
+Documentation edits needed since last update (mid-December 2019)
 
 - Sticky PTT
 - Side Key 1 options
