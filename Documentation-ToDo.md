@@ -7,3 +7,5 @@ Documentation edits needed since last update (mid-December 2019)
 - Lastheard screen SK1
 - Manual backlight
 - Talker Alias transmission/handling
+- VFO Scan
+- FN+key combinations
