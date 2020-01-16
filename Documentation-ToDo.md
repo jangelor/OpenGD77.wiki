@@ -9,6 +9,7 @@ Documentation edits needed since last update (mid-December 2019)
 - Talker Alias transmission/handling
 - VFO Scan
 - FN+key combinations
+
 -- 1 Scan
 -- 2 Battery
 -- 3 Lastheard
