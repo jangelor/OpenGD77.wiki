@@ -9,3 +9,9 @@ Documentation edits needed since last update (mid-December 2019)
 - Talker Alias transmission/handling
 - VFO Scan
 - FN+key combinations
+-- 1 Scan
+-- 2 Battery
+-- 3 Lastheard
+-- 4 Channel details
+-- 7 Decrease brightness
+-- 8 Increase brightness
