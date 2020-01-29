@@ -10,9 +10,10 @@ Documentation edits needed since last update (mid-December 2019)
 - VFO Scan
 - FN+key combinations
 
-* 1 Scan
-* 2 Battery
-* 3 Lastheard
-* 4 Channel details
-* 7 Decrease brightness
-* 8 Increase brightness
+
+** 1 Scan
+** 2 Battery
+** 3 Lastheard
+** 4 Channel details
+** 7 Decrease brightness
+** 8 Increase brightness
