@@ -8,12 +8,13 @@ Documentation edits needed since last update (mid-December 2019)
 - Manual backlight
 - Talker Alias transmission/handling
 - VFO Scan
-- FN+key combinations
 
+FN+key combinations are planned as user-definable, but they are currently set to the following:
+* 1 Scan
+* 2 Battery
+* 3 Lastheard
+* 4 Channel details
+* 7 Decrease brightness
+* 8 Increase brightness
 
-** 1 Scan
-** 2 Battery
-** 3 Lastheard
-** 4 Channel details
-** 7 Decrease brightness
-** 8 Increase brightness
+See https://opengd77.com forum for the latest discussions.
