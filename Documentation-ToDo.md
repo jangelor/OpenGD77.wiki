@@ -6,7 +6,9 @@ Documentation edits needed since last update (mid-December 2019)
 - Private call handling
 - Lastheard screen SK1
 - Manual backlight
-- Talker Alias transmission/handling
+- Talker Alias transmission
+- Talker Alias first
+- Private call notification on/off
 - VFO Scan
 
 FN+key combinations are planned as user-definable, but they are currently set to the following:
