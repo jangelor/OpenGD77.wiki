@@ -1,0 +1,3 @@
+Welcome to the OpenGD77 wiki! 
+
+"Go to OpenGD77 Documentation ToDo.":https://github.com/jangelor/OpenGD77/wiki/Documentation-ToDo
