@@ -1,4 +1,4 @@
-Documentation edits needed since last update (mid-December 2019)
+Documentation edits needed since last update (mid-December 2019):
 
 * Sticky PTT or "PTT latch"
 - Lets you toggle PTT on and off with the PTT key (no need to press and hold)
@@ -37,4 +37,4 @@ Documentation edits needed since last update (mid-December 2019)
 - 7 Decrease brightness
 - 8 Increase brightness
 
-See https://opengd77.com forum for the latest discussions. See https://github.com/rogerclarkmelbourne/OpenGD77/blob/master/docs/OpenGD77%20User%20Guide.md for the latest official documentation.
+See the "OpenGD77 forum":https://opengd77.com for the latest discussions. "Click here for the latest official documentation":https://github.com/rogerclarkmelbourne/OpenGD77/blob/master/docs/OpenGD77%20User%20Guide.md .
