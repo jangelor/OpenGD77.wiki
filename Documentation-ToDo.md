@@ -1,14 +1,15 @@
 Documentation edits needed since last update (mid-December 2019)
 
-- Sticky PTT
+- Sticky PTT or "PTT latch"
 - Side Key 1 options
 - Hotspot options for Bluedv and Pi-Star
 - Private call handling (notification on/off)
 - Lastheard screen SK1
 - Manual backlight
-- Talker Alias transmission
-- Talker Alias first
+- Custom Talker Alias transmission
+- Station ID priority/order (Contact list, talker alias, or database)
 - VFO Scan
+- New scan mode: Stop
 - New power settings: 50mW and 5W++
 
 FN+key combinations are planned as user-definable, but they are currently set to the following:
