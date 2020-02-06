@@ -8,21 +8,33 @@ Documentation edits needed since last update (mid-December 2019)
 - In Last Hard, hold to view lastheard details like TalkGroup and time elapsed
 
 * Hotspot options for Bluedv and Pi-Star
+- Hotspot mode is now activated via Options menu and not side key
+
 * Private call handling (notification on/off)
-* Lastheard screen SK1
+- Turn "on" to receive beeping notification of private call. "Off" to simply receive private calls without this sound.
+
 * Manual backlight
+- Option to use Side Key 1 to toggle backlight on and off. Otherwise, it is automatic. Upon install, you need to adjust this to your desired duration (otherwise constantly on).
+
 * Custom Talker Alias transmission
+- If "on", radio will transmit your custom text from CPS as "talker alias". Useful for simplex transmissions. Otherwise, BrandMeister uses APRS information as TA (need to confirm which overrides which).
+
 * Station ID priority/order (Contact list, talker alias, or database)
+- Addresses performance issues, and gives user a choice which one to prioritize.
+
 * VFO Scan
+- Set minimum and maximum for scan range.
+
 * New scan mode: Stop
 * New power settings: 50mW and 5W++
+- 5W++ drives full power with PA, but this function is likely to be removed (or hidden) in future releases to prevent issues.
 
-FN+key combinations are planned as user-definable, but they are currently set to the following:
-* 1 Scan
-* 2 Battery
-* 3 Lastheard
-* 4 Channel details
-* 7 Decrease brightness
-* 8 Increase brightness
+* FN+key combinations are planned as user-definable, but they are currently set to the following:
+- 1 Scan
+- 2 Battery
+- 3 Lastheard
+- 4 Channel details (focus on color code)
+- 7 Decrease brightness
+- 8 Increase brightness
 
 See https://opengd77.com forum for the latest discussions. See https://github.com/rogerclarkmelbourne/OpenGD77/blob/master/docs/OpenGD77%20User%20Guide.md for the latest official documentation.
