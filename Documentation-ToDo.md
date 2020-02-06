@@ -1,7 +1,7 @@
 Documentation edits needed since last update (mid-December 2019)
 
 * Sticky PTT or "PTT latch"
-** Lets you toggle PTT on and off with the PTT key (no need to press and hold)
+* * Lets you toggle PTT on and off with the PTT key (no need to press and hold)
 
 - Side Key 1 options
 - Hotspot options for Bluedv and Pi-Star
