@@ -20,4 +20,4 @@ FN+key combinations are planned as user-definable, but they are currently set to
 * 7 Decrease brightness
 * 8 Increase brightness
 
-See https://opengd77.com forum for the latest discussions.
+See https://opengd77.com forum for the latest discussions. See https://github.com/rogerclarkmelbourne/OpenGD77/blob/master/docs/OpenGD77%20User%20Guide.md for the latest official documentation.
