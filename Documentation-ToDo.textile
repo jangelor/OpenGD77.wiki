@@ -26,8 +26,11 @@ Documentation edits needed since last update (mid-December 2019):
 - Set minimum and maximum for scan range.
 
 * New scan mode: Stop
-* New power settings: 50mW and 5W++
+* New power settings: 50mW and 5W++ (5W++ can be accessed by pressing and holding FN+right)
 - 5W++ drives full power with PA, but this function is likely to be removed (or hidden) in future releases to prevent issues.
+
+* Create new channel from VFO
+- Accessible via orange button from VFO mode
 
 * FN+key combinations are planned as user-definable, but they are currently set to the following:
 - 1 Scan
