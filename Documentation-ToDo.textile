@@ -19,11 +19,12 @@ OpenGD77 is a very active project, with several updates each week. Some document
 * Manual backlight
 - Option to use Side Key 1 to toggle backlight on and off. Otherwise, it is automatic. Upon install, you need to adjust this to your desired duration (otherwise constantly on).
 
-* Custom Talker Alias transmission
-- If "on", radio will transmit your custom text from CPS as "talker alias". Useful for simplex transmissions. Otherwise, BrandMeister uses APRS information as TA (need to confirm which overrides which).
+* Contact/caller ID
+- Display: 2 lines, 1 line, Auto - Change view preference, whether to keep caller ID info in one line only, split into two lines (callsign / name), or automatic depending on length.
+- Station ID priority/order (Contact list, talker alias, or database): Addresses performance issues, and gives user a choice which one to prioritize.
 
-* Station ID priority/order (Contact list, talker alias, or database)
-- Addresses performance issues, and gives user a choice which one to prioritize.
+* Custom Talker Alias transmission
+- If "on", radio will transmit your custom text from CPS as "talker alias". Useful for simplex transmissions. Otherwise, BrandMeister uses APRS information as TA (need to confirm which overrides which). 
 
 * VFO Scan
 - Set minimum and maximum for scan range.
