@@ -1,4 +1,4 @@
-Documentation edits needed since last update (mid-December 2019):
+OpenGD77 is a very active project, with several updates each week. Some documentation edits needed since last major update of the OpenGD77 User Guide (mid-December 2019):
 
 * Sticky PTT or "PTT latch"
 - Lets you toggle PTT on and off with the PTT key (no need to press and hold)
