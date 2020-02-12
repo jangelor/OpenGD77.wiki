@@ -5,7 +5,10 @@ Documentation edits needed since last update (mid-December 2019):
 
 * Side Key 1 options
 - Hold to quickly view channel details
-- In Last Hard, hold to view lastheard details like TalkGroup and time elapsed
+- If backlight is set to manual, SK1 toggles it on and off
+
+* Lastheard screen
+- Hold blue button to view lastheard details like TalkGroup and time elapsed
 
 * Hotspot options for Bluedv and Pi-Star
 - Hotspot mode is now activated via Options menu and not side key
