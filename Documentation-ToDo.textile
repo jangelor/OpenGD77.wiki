@@ -36,10 +36,11 @@ OpenGD77 is a very active project, with several updates each week. Some document
 * Create new channel from VFO
 - Accessible via orange button from VFO mode
 
-* Filter. TalkGroup filtering is accessible via orange button in the filtering line. Levels are: TS, TG, Ct 
+* Filter. TalkGroup filtering is accessible via orange button in the filtering line. Levels are: CC, TS, TG, Ct 
 - TS: When turned on, radio only listens to current TimeSlot. When off, it is "promiscuous" listening on both TS (TS1/TS2 logo in reverse).
 - TG: This level adds TG filtering on top of TS filter. It suppresses Rx for transmissions addressed to TGs other than the one currently selected. (2020-02-12 release)
 - Ct: This allows you to hear stations you have entered into the digital Contacts, as Private Call contacts.
+- CC (new feature), when turned off, the radio will essentially scan across all color codes and will tune in to the correct one. When CC filtering is on (the first level), the signal's color code needs to match in order for radio to properly output the signal/audio.
 
 * FN+key combinations are planned as user-definable, but they are currently set to the following:
 - 1 Scan
