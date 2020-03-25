@@ -46,6 +46,9 @@ OpenGD77 is a very active project, with several updates each week. Some document
 - Options like DMR gain and beep volume are moved here.
 - New option: DMR beep
 
+* Channel Details
+- Press Blue+Green to save edits
+
 * FN+key combinations are planned as user-definable, but they are currently set to the following:
 - 1 Scan
 - 2 Battery
